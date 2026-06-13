@@ -13,7 +13,7 @@ def get_suggestion(note):
     # categorization
     if "assignment" in note or "exam" in note or "study" in note:
         category = "Study"
-    elif "meeting" in note or "project" in note or "work":
+    elif "meeting" in note or "project" in note or "work" in note:
         category = "Work"
     else:
         category = "Personal"
